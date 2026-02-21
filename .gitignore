@@ -1,0 +1,4 @@
+# Ignore virtual environment
+*/__pycache__
+*/venv
+db.sqlite3
